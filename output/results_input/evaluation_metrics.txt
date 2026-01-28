@@ -1,0 +1,21 @@
+============================================================
+EVALUATION METRICS
+============================================================
+
+Word Error Rate (WER):
+  WER: 20.00%
+  Substitutions: 1
+  Deletions: 0
+  Insertions: 0
+  Correct: 4
+
+Character Error Rate (CER):
+  CER: 3.45%
+
+Audio Quality Metrics:
+  duration: 3.4800
+  avg_rms: 0.01927582360804081
+  max_rms: 0.10859730839729309
+  avg_zcr: 0.1377
+  avg_spectral_centroid: 2017.8904
+  snr_db: 0.2646

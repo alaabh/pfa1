@@ -1,0 +1,11 @@
+============================================================
+ASR PROCESSING SUMMARY
+============================================================
+
+Input File: input.mp4
+Transcription Length: 30 characters
+Transcription Words: 5
+WER: 20.00%
+CER: 3.45%
+Audio Duration: 3.48s
+Audio SNR: 0.26 dB

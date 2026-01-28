@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  whisper-asr:
+    build: .
+    container_name: whisper-asr-app
+    volumes:
+      - ./output:/app/output
+      - ./models:/app/models
+      # Mount your file directly
+      - ./input.mp4:/app/data/input.mp4
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TRANSFORMERS_CACHE=/app/models
+      - REFERENCE_TEXT=Put your reference text here
+      - LANGUAGE=en
+    command: python app.py
